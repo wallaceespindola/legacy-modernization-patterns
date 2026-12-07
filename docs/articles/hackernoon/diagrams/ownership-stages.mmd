@@ -1,0 +1,6 @@
+flowchart LR
+    S1["Stage 1<br/>Legacy owns writes<br/>New side = CDC read copy"] --> S2["Stage 2<br/>Legacy owns writes<br/>New side computes in shadow<br/>reconciled daily"]
+    S2 --> S3["Stage 3<br/>New side owns writes<br/>Legacy = read copy<br/>via reverse sync"]
+    S3 --> S4["Stage 4<br/>Legacy consumers migrated<br/>reverse sync retired"]
+    classDef k fill:#1e3a5f,stroke:#4da3ff,color:#fff;
+    class S3 k;
