@@ -16,4 +16,4 @@ mvn verify
 ```
 
 Author: Wallace Espindola, Solution Architect. [GitHub](https://github.com/wallaceespindola/),
-[LinkedIn](https://www.linkedin.com/in/wallaceespindola/). Licensed under Apache 2.0.
+[LinkedIn](https://www.linkedin.com/in/wallaceespindola/). Licensed under MIT.
