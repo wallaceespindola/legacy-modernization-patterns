@@ -119,7 +119,7 @@ public record LegacyAccountRecord(String accountId, char typeFlag, BigDecimal ba
 }
 ```
 
-The record keeps the legacy vocabulary on purpose (`typeFlag`, `returnCode`), because interpretation belongs to the translator. IBM037 is in the JDK's extended encoding set, which [Oracle's supported encodings page](https://docs.oracle.com/en/java/javase/25/intl/supported-encodings.html) places in the `jdk.charsets` module. A trimmed `jlink` image without that module fails at class initialization, so add it explicitly.
+The record keeps the legacy vocabulary on purpose (`typeFlag`, `returnCode`), because interpretation belongs to the translator. `IBM037` is in the JDK's extended encoding set, which [Oracle's supported encodings page](https://docs.oracle.com/en/java/javase/25/intl/supported-encodings.html) places in the `jdk.charsets` module. A trimmed `jlink` image without that module fails at class initialization, so add it explicitly.
 
 Interpretation happens in the translator. `AccountLookup` is a sealed interface with three records, `Found(AccountBalance)`, `NotFound(accountId)` and `Blocked(accountId)`, and the type flag becomes an explicit `BalanceType`. Here is `acl/AccountTranslator.java`, package and imports trimmed:
 

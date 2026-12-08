@@ -11,7 +11,7 @@ Rules checked on 2026-10-18 against official help pages and submission guideline
 | Tags | Max 4, comma-separated, lowercase alphanumeric | [Editor guide](https://dev.to/p/editor_guide) |
 | Word count | No official limit; skill target 1,000 to 3,000 (unverified) | none |
 | Cover image | 1000 x 420 (about 2.38:1) recommended | [Editor guide](https://dev.to/p/editor_guide) |
-| Cover safe area | Social previews can crop to about 800 x 418; keep key content centred (community report, unverified) | [DEV thread](https://dev.to/smitterhane/what-size-should-a-cover-image-of-a-post-be-2n9b) |
+| Cover safe area | Social previews can crop to about 800 x 418; keep key content centred (community report, unverified) | [Dev.to thread](https://dev.to/smitterhane/what-size-should-a-cover-image-of-a-post-be-2n9b) |
 | Image file size | Not stated (GIFs limited to 200 megapixels per frame) | [Editor guide](https://dev.to/p/editor_guide) |
 | Text in images | No rule | none |
 | Markdown | Standard Markdown, inline HTML, Liquid embeds, KaTeX; tables render (GFM); Mermaid not documented, use PNG | [Editor guide](https://dev.to/p/editor_guide) |
@@ -108,7 +108,7 @@ Rules checked on 2026-10-18 against official help pages and submission guideline
 | Rule | Value | Source |
 |------|-------|--------|
 | Format | PDF only | [File types](https://help.speakerdeck.com/help/what-file-types-do-you-support) |
-| File size | Max 150 MB (250 MB on PRO) | [Deck size](https://help.speakerdeck.com/help/how-large-of-a-deck-can-i-upload) |
+| File size | Max 150 MB (250 MB on Speaker Deck Pro) | [Deck size](https://help.speakerdeck.com/help/how-large-of-a-deck-can-i-upload) |
 | Aspect ratio | Not specified; 16:9 is the common default (unverified) | none |
 | Quality | Export at high resolution to avoid blurry slides | [Speaker Deck blog](https://blog.speakerdeck.com/publishing-tips-for-storyboard-artists/) |
 

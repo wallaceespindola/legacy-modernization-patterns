@@ -12,6 +12,7 @@ COBOL reserved words (COMPUTE, ROUNDED, REDEFINES...), copybook field names (ACC
 | **AI** | Artificial Intelligence. | AI |
 | **API** | Application Programming Interface. | Integration |
 | **AWS** | Amazon Web Services. | Cloud |
+| **BCBS** | Basel Committee on Banking Supervision (BCBS 239: principles for risk data aggregation and reporting). | Banking |
 | **BCBS 239** | Basel Committee on Banking Supervision standard 239: principles for risk data aggregation and risk reporting (data lineage). | Regulation |
 | **CDC** | Change Data Capture: streaming row-level changes out of a database's log. | Data |
 | **CI** | Continuous Integration. | DevOps |
@@ -41,19 +42,24 @@ COBOL reserved words (COMPUTE, ROUNDED, REDEFINES...), copybook field names (ACC
 | **ID** | Identifier. | General |
 | **IMS** | Information Management System: IBM hierarchical database and transaction manager. | Mainframe |
 | **IP** | Intellectual Property. | Business |
+| **JAVAPRO** | Name of the Java magazine (written in capitals), not an acronym. | General |
 | **JCL** | Job Control Language: describes and runs mainframe batch jobs. | Mainframe |
 | **JDBC** | Java Database Connectivity. | Java |
 | **JDK** | Java Development Kit. | Java |
 | **JMS** | Java Message Service (Jakarta Messaging). | Java |
 | **JOBOL** | Slang for "Java written like COBOL": line-by-line translation that keeps COBOL structure. | Modernization |
 | **JPEG** | Joint Photographic Experts Group image format. | Format |
+| **JPG** | JPEG image file extension (Joint Photographic Experts Group). | General |
 | **JSON** | JavaScript Object Notation. | Format |
+| **KB** | Kilobyte. | General |
 | **KB / MB / TB** | Kilobyte / Megabyte / Terabyte. | General |
 | **KYC** | Know Your Customer: customer identity verification obligations. | Banking |
+| **MB** | Megabyte. | General |
 | **MIPS** | Millions of Instructions Per Second: mainframe capacity unit, often the basis of software licensing cost. | Mainframe |
 | **MQ** | Message Queue; usually IBM MQ in mainframe estates. | Integration |
 | **MSU** | Millions of Service Units: IBM's z/OS capacity unit used for software pricing. | Mainframe |
 | **OK** | Success status; in the examples the legacy response code `"00"` (record found). | General |
+| **PCI** | Payment Card Industry (PCI DSS: the card data security standard). | Banking |
 | **PCI DSS** | Payment Card Industry Data Security Standard. | Regulation |
 | **PDF** | Portable Document Format. | Format |
 | **PIC** | COBOL PICTURE clause: declares a field's type, length, decimals and sign (e.g. PIC S9(11)V99). | Mainframe |

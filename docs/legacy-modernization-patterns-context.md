@@ -263,7 +263,7 @@ Treat AI as a _candidate generator_ and humans plus deterministic checks as the 
 
 **More high-value uses:**
 
-- **Copybook → schema generation:** COBOL copybooks to JSON Schema / Avro / Java records, including REDEFINES and OCCURS DEPENDING ON handling. Verify with round-trip tests on real records.
+- **Copybook → schema generation:** COBOL copybooks to JSON Schema / Avro / Java records, including `REDEFINES` and `OCCURS DEPENDING ON` handling. Verify with round-trip tests on real records.
 - **Characterization test generation:** use production-like inputs to generate golden-master cases. Humans decide which current behaviors are bugs vs requirements.
 - **Dead code and unused path detection:** combine static analysis with runtime usage (SMF/CICS statistics) to shrink scope before migrating. Often a big share of the estate is unused.
 - **Documentation recovery:** explain programs, JCL flows, and data lineage for onboarding modern engineers.
