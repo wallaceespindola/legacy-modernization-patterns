@@ -5,7 +5,8 @@ Title: Ask AI what the old system does before you ask it to rewrite
 Spaces (max 4): AI Engineering, AI Adoption, Agents
 Tags: Legacy modernization, Software architecture, AI coding
 Cover: banner.jpg (first image, 1600x900); second image: diagrams/explain-first.png
-Status: draft, not posted
+Live: https://ai.lounge.ai/p/ask-ai-what-the-old-system-does-before-you-ask-it-to-rewrite-dec-30-2026
+Published: 2026-12-30
 Earlier article on the idea: https://medium.com/@wallaceespindola/above-the-rewrite-how-ai-is-changing-legacy-modernization-ed757a9087a3
 -->
 
