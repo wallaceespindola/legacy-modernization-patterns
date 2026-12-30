@@ -193,6 +193,8 @@ The Solution Architect's job is to pick the pattern for the problem rather than 
 
 AI is useful as a candidate generator: mapping dependencies, extracting business rules from COBOL, turning copybooks into schemas, generating characterization tests from production-like inputs, finding dead code and clustering parallel-run mismatches by cause. Humans and deterministic checks are the gate. Every extracted rule should cite its source program and line, generated tests are validated against real legacy outputs, core banking source stays on approved deployments, and COBOL is re-expressed in the new domain model instead of transliterated line by line into Java.
 
+A starting prompt for that discovery step is in [docs/prompts/explain-before-rewrite.md](docs/prompts/explain-before-rewrite.md).
+
 ## Java examples
 
 [`examples/account-modernization/`](examples/account-modernization/) is a small Java 25 module (Maven, JUnit 5, no Spring, no database) that implements the patterns where the details matter most:

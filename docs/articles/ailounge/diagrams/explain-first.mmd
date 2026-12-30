@@ -1,0 +1,8 @@
+flowchart LR
+  O["Old code"] --> E["AI explains:<br/>rules, callers,<br/>open questions"] --> P["People confirm<br/>and group the rules"] --> R["Old system runs the<br/>inputs, outputs recorded"] --> N["AI helps write<br/>one new slice"] --> C{"Same<br/>output?"}
+  C -->|yes| T["Route traffic<br/>to the slice"]
+  C -->|"no: back to the rules"| P
+  classDef hot fill:#ff7a4d,stroke:#c2451a,color:#1a1a1a
+  classDef cool fill:#dbeafe,stroke:#3b82f6,color:#1a1a1a
+  class P,C hot
+  class O,E,R,N,T cool
